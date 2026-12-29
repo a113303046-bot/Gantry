@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="940" viewBox="0 0 1400 940" role="img" aria-labelledby="title desc">
+  <title id="title">Y 軸步進馬達接線圖</title>
+  <desc id="desc">NUCLEO-F446RE 的 CN10-4、CN10-2、CN10-6 分別接第三片 A4988 的 STEP、DIR、ENABLE，CN7-1、CN7-2 接前後常開限位。橘色的 3.3 V 與馬達電源正極分開，所有 GND 共地。</desc>
+  <rect width="1400" height="940" fill="#f7fafc"/>
+  <g font-family="Segoe UI, Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+    <text x="48" y="62" font-size="38" fill="#142e47" font-weight="700" text-anchor="start">Y 軸步進馬達接線圖</text>
+    <text x="1352" y="60" font-size="25" fill="#185db6" font-weight="700" text-anchor="end">NUCLEO-F446RE   /   A4988   /   1/16 微步</text>
+    <text x="48" y="106" font-size="22" fill="#475d70" font-weight="400" text-anchor="start">CN10-4 表示 CN10 的第 4 腳。依板上編號與模組絲印接線，圖中按功能排列。</text>
+    <rect x="48" y="144" width="310" height="412" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <rect x="554" y="144" width="292" height="412" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <rect x="1042" y="144" width="310" height="200" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <rect x="1042" y="362" width="310" height="194" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <text x="203" y="188" font-size="25" fill="#142e47" font-weight="700" text-anchor="middle">NUCLEO-F446RE</text>
+    <text x="700" y="188" font-size="25" fill="#142e47" font-weight="700" text-anchor="middle">Y 軸專用 A4988</text>
+    <text x="1197" y="188" font-size="25" fill="#142e47" font-weight="700" text-anchor="middle">外接直流電源</text>
+    <path d="M49 209H357" fill="none" stroke="#d8e1e8" stroke-width="2"/>
+    <path d="M555 209H845" fill="none" stroke="#d8e1e8" stroke-width="2"/>
+    <path d="M1043 209H1351" fill="none" stroke="#d8e1e8" stroke-width="2"/>
+    <text x="82" y="258" font-size="26" fill="#185db6" font-weight="700" text-anchor="start">CN10-4</text>
+    <text x="320" y="258" font-size="22" fill="#475d70" font-weight="500" text-anchor="end">PC6</text>
+    <path d="M358 250H554" fill="none" stroke="#185db6" stroke-width="4"/>
+    <circle cx="358" cy="250" r="7" fill="#185db6"/>
+    <circle cx="554" cy="250" r="7" fill="#185db6"/>
+    <text x="456" y="238" font-size="18" fill="#185db6" font-weight="600" text-anchor="middle">步進脈衝</text>
+    <text x="578" y="258" font-size="23" fill="#185db6" font-weight="700" text-anchor="start">STEP</text>
+    <text x="82" y="323" font-size="26" fill="#007666" font-weight="700" text-anchor="start">CN10-2</text>
+    <text x="320" y="323" font-size="22" fill="#475d70" font-weight="500" text-anchor="end">PC8</text>
+    <path d="M358 315H554" fill="none" stroke="#007666" stroke-width="4"/>
+    <circle cx="358" cy="315" r="7" fill="#007666"/>
+    <circle cx="554" cy="315" r="7" fill="#007666"/>
+    <text x="456" y="303" font-size="18" fill="#007666" font-weight="600" text-anchor="middle">方向</text>
+    <text x="578" y="323" font-size="23" fill="#007666" font-weight="700" text-anchor="start">DIR</text>
+    <text x="82" y="388" font-size="26" fill="#7647a6" font-weight="700" text-anchor="start">CN10-6</text>
+    <text x="320" y="388" font-size="22" fill="#475d70" font-weight="500" text-anchor="end">PC5</text>
+    <path d="M358 380H554" fill="none" stroke="#7647a6" stroke-width="4"/>
+    <circle cx="358" cy="380" r="7" fill="#7647a6"/>
+    <circle cx="554" cy="380" r="7" fill="#7647a6"/>
+    <text x="456" y="368" font-size="18" fill="#7647a6" font-weight="600" text-anchor="middle">低電位啟用</text>
+    <text x="578" y="388" font-size="23" fill="#7647a6" font-weight="700" text-anchor="start">ENABLE</text>
+    <text x="82" y="453" font-size="26" fill="#384959" font-weight="700" text-anchor="start">CN10-9</text>
+    <text x="320" y="453" font-size="22" fill="#475d70" font-weight="500" text-anchor="end">GND</text>
+    <path d="M358 445H554" fill="none" stroke="#384959" stroke-width="4"/>
+    <circle cx="358" cy="445" r="7" fill="#384959"/>
+    <circle cx="554" cy="445" r="7" fill="#384959"/>
+    <text x="456" y="433" font-size="18" fill="#384959" font-weight="600" text-anchor="middle">共地</text>
+    <text x="578" y="453" font-size="23" fill="#384959" font-weight="700" text-anchor="start">GND</text>
+    <text x="82" y="518" font-size="26" fill="#b55c00" font-weight="700" text-anchor="start">CN7-16</text>
+    <text x="320" y="518" font-size="22" fill="#475d70" font-weight="500" text-anchor="end">3V3</text>
+    <path d="M358 510H554" fill="none" stroke="#b55c00" stroke-width="4"/>
+    <circle cx="358" cy="510" r="7" fill="#b55c00"/>
+    <circle cx="554" cy="510" r="7" fill="#b55c00"/>
+    <text x="456" y="498" font-size="18" fill="#b55c00" font-weight="600" text-anchor="middle">邏輯電源</text>
+    <text x="578" y="518" font-size="23" fill="#b55c00" font-weight="700" text-anchor="start">VDD</text>
+    <text x="822" y="258" font-size="23" fill="#b62a31" font-weight="700" text-anchor="end">VMOT</text>
+    <path d="M846 250H1042" fill="none" stroke="#b62a31" stroke-width="4"/>
+    <circle cx="846" cy="250" r="7" fill="#b62a31"/>
+    <circle cx="1042" cy="250" r="7" fill="#b62a31"/>
+    <text x="1064" y="258" font-size="22" fill="#b62a31" font-weight="600" text-anchor="start">＋  例如 12 V</text>
+    <text x="822" y="323" font-size="23" fill="#384959" font-weight="700" text-anchor="end">GND</text>
+    <path d="M846 315H1042" fill="none" stroke="#384959" stroke-width="4"/>
+    <circle cx="846" cy="315" r="7" fill="#384959"/>
+    <circle cx="1042" cy="315" r="7" fill="#384959"/>
+    <text x="1064" y="323" font-size="22" fill="#384959" font-weight="600" text-anchor="start">−   與 Nucleo 共地</text>
+    <text x="822" y="395" font-size="23" fill="#185db6" font-weight="700" text-anchor="end">1A</text>
+    <path d="M846 387H1042" fill="none" stroke="#185db6" stroke-width="4"/>
+    <circle cx="846" cy="387" r="7" fill="#185db6"/>
+    <circle cx="1042" cy="387" r="7" fill="#185db6"/>
+    <text x="822" y="441" font-size="23" fill="#185db6" font-weight="700" text-anchor="end">1B</text>
+    <path d="M846 433H1042" fill="none" stroke="#185db6" stroke-width="4"/>
+    <circle cx="846" cy="433" r="7" fill="#185db6"/>
+    <circle cx="1042" cy="433" r="7" fill="#185db6"/>
+    <text x="822" y="492" font-size="23" fill="#007666" font-weight="700" text-anchor="end">2A</text>
+    <path d="M846 484H1042" fill="none" stroke="#007666" stroke-width="4"/>
+    <circle cx="846" cy="484" r="7" fill="#007666"/>
+    <circle cx="1042" cy="484" r="7" fill="#007666"/>
+    <text x="822" y="538" font-size="23" fill="#007666" font-weight="700" text-anchor="end">2B</text>
+    <path d="M846 530H1042" fill="none" stroke="#007666" stroke-width="4"/>
+    <circle cx="846" cy="530" r="7" fill="#007666"/>
+    <circle cx="1042" cy="530" r="7" fill="#007666"/>
+    <circle cx="886" cy="250" r="7" fill="#b62a31"/>
+    <circle cx="886" cy="315" r="7" fill="#384959"/>
+    <path d="M886 250 V276 M865 276 H907 M865 287 H907 M886 287 V315" fill="none" stroke="#384959" stroke-width="4"/>
+    <text x="862" y="271" font-size="21" fill="#b62a31" font-weight="700" text-anchor="start">+</text>
+    <text x="919" y="290" font-size="20" fill="#384959" font-weight="600" text-anchor="start">≥ 47 µF</text>
+    <path d="M1043 458H1351" fill="none" stroke="#d8e1e8" stroke-width="2"/>
+    <path d="M1042 387 h36 v5 q-26 6 0 12 q-26 6 0 12 q-26 6 0 12 v5 h-36" fill="none" stroke="#185db6" stroke-width="4"/>
+    <text x="1110" y="417" font-size="23" fill="#185db6" font-weight="700" text-anchor="start">馬達線圈 A</text>
+    <path d="M1042 484 h36 v5 q-26 6 0 12 q-26 6 0 12 q-26 6 0 12 v5 h-36" fill="none" stroke="#007666" stroke-width="4"/>
+    <text x="1110" y="514" font-size="23" fill="#007666" font-weight="700" text-anchor="start">馬達線圈 B</text>
+    <circle cx="456" cy="510" r="7" fill="#b55c00"/>
+    <path d="M456 510 V613 H554" fill="none" stroke="#b55c00" stroke-width="4"/>
+    <rect x="554" y="578" width="798" height="70" rx="14" fill="#fff8ec" stroke="#e5c194" stroke-width="2"/>
+    <circle cx="554" cy="613" r="7" fill="#b55c00"/>
+    <text x="578" y="621" font-size="24" fill="#b55c00" font-weight="700" text-anchor="start">MS1、MS2、MS3、RESET、SLEEP 全部接 3.3 V</text>
+    <text x="48" y="620" font-size="22" fill="#b55c00" font-weight="600" text-anchor="start">固定 1/16 微步，保持喚醒</text>
+    <text x="48" y="701" font-size="26" fill="#142e47" font-weight="700" text-anchor="start">Y 軸限位開關</text>
+    <text x="1352" y="700" font-size="21" fill="#475d70" font-weight="500" text-anchor="end">常開接點（NO）・ 內部上拉 ・ 按下接地</text>
+    <rect x="48" y="723" width="636" height="86" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <text x="72" y="776" font-size="22" fill="#142e47" font-weight="700" text-anchor="start">前限位</text>
+    <text x="156" y="776" font-size="20" fill="#185db6" font-weight="700" text-anchor="start">CN7-1 / PC10</text>
+    <path d="M315 768H393" fill="none" stroke="#185db6" stroke-width="4"/>
+    <circle cx="315" cy="768" r="7" fill="#185db6"/>
+    <circle cx="393" cy="768" r="7" fill="#185db6"/>
+    <path d="M478 768H578" fill="none" stroke="#384959" stroke-width="4"/>
+    <circle cx="478" cy="768" r="7" fill="#384959"/>
+    <circle cx="578" cy="768" r="7" fill="#384959"/>
+    <path d="M478 768 l-70 -29" stroke="#384959" stroke-width="4"/>
+    <text x="385" y="752" font-size="17" fill="#185db6" font-weight="600" text-anchor="end">NO</text>
+    <text x="488" y="752" font-size="17" fill="#384959" font-weight="600" text-anchor="start">COM</text>
+    <text x="598" y="776" font-size="22" fill="#384959" font-weight="700" text-anchor="start">GND</text>
+    <rect x="716" y="723" width="636" height="86" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <text x="740" y="776" font-size="22" fill="#142e47" font-weight="700" text-anchor="start">後限位</text>
+    <text x="824" y="776" font-size="20" fill="#185db6" font-weight="700" text-anchor="start">CN7-2 / PC11</text>
+    <path d="M983 768H1061" fill="none" stroke="#185db6" stroke-width="4"/>
+    <circle cx="983" cy="768" r="7" fill="#185db6"/>
+    <circle cx="1061" cy="768" r="7" fill="#185db6"/>
+    <path d="M1146 768H1246" fill="none" stroke="#384959" stroke-width="4"/>
+    <circle cx="1146" cy="768" r="7" fill="#384959"/>
+    <circle cx="1246" cy="768" r="7" fill="#384959"/>
+    <path d="M1146 768 l-70 -29" stroke="#384959" stroke-width="4"/>
+    <text x="1053" y="752" font-size="17" fill="#185db6" font-weight="600" text-anchor="end">NO</text>
+    <text x="1156" y="752" font-size="17" fill="#384959" font-weight="600" text-anchor="start">COM</text>
+    <text x="1266" y="776" font-size="22" fill="#384959" font-weight="700" text-anchor="start">GND</text>
+    <path d="M48 840H1352" fill="none" stroke="#c4d1da" stroke-width="2"/>
+    <text x="48" y="880" font-size="23" fill="#b62a31" font-weight="700" text-anchor="start">接線前先斷電</text>
+    <text x="226" y="880" font-size="20" fill="#142e47" font-weight="500" text-anchor="start">電解電容靠近 VMOT，正極接 VMOT，負極接 GND。先依馬達額定相電流和驅動板規格設定限流。</text>
+    <text x="48" y="916" font-size="20" fill="#475d70" font-weight="500" text-anchor="start">ENABLE 接 PC5 時不可再短接 GND。未接限位時沒有行程保護。先用 STATUS 檢查開關，再用 YSTEP 1 試方向。</text>
+  </g>
+</svg>

@@ -23,6 +23,8 @@
 /* USER CODE BEGIN Includes */
 #include "gantry_console.h"
 #include "stepper_a4988.h"
+#include "x_motor.h"
+#include "y_motor.h"
 
 /* USER CODE END Includes */
 
@@ -92,13 +94,17 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
   Stepper_Init();
+  XMotor_Init();
+  YMotor_Init();
   if ((Stepper_SetStepAngleDeg(1.8f) != HAL_OK) ||
       (Stepper_SetMicrostep(STEPPER_MICROSTEP_SIXTEENTH) != HAL_OK) ||
-      (Stepper_SetStartSpeed(2.0f) != HAL_OK) ||
-      (Stepper_SetSpeed(150.0f) != HAL_OK) ||
+      (Stepper_SetStartSpeed(Z_START_RPM) != HAL_OK) ||
+      (Stepper_SetSpeed(Z_TARGET_RPM) != HAL_OK) ||
       (Stepper_SetAcceleration(20.0f) != HAL_OK) ||
       (Stepper_SetDeceleration(20.0f) != HAL_OK) ||
-      (Stepper_SetJerk(100.0f) != HAL_OK))
+      (Stepper_SetJerk(100.0f) != HAL_OK) ||
+      (XMotor_SetSpeed(X_START_RPM) != HAL_OK) ||
+      (YMotor_SetSpeed(Y_START_RPM) != HAL_OK))
   {
     Error_Handler();
   }
@@ -119,6 +125,8 @@ int main(void)
     /* USER CODE BEGIN 3 */
     GantryConsole_Update();
     Stepper_Update();
+    XMotor_Update();
+    YMotor_Update();
     __WFI();
   }
   /* USER CODE END 3 */
@@ -224,6 +232,10 @@ static void MX_GPIO_Init(void)
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(LD2_GPIO_Port, LD2_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(X_ENABLE_GPIO_Port, X_ENABLE_Pin, GPIO_PIN_SET);
+  HAL_GPIO_WritePin(Y_ENABLE_GPIO_Port, Y_ENABLE_Pin, GPIO_PIN_SET);
+  HAL_GPIO_WritePin(GPIOC, X_DIR_Pin | Y_DIR_Pin | Y_STEP_Pin, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(X_STEP_GPIO_Port, X_STEP_Pin, GPIO_PIN_RESET);
 
   /*Configure GPIO pin : B1_Pin */
   GPIO_InitStruct.Pin = B1_Pin;
@@ -238,11 +250,23 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(LD2_GPIO_Port, &GPIO_InitStruct);
 
+  /* Keep both horizontal drivers disabled while configuring STEP. */
+  GPIO_InitStruct.Pin = X_ENABLE_Pin;
+  HAL_GPIO_Init(X_ENABLE_GPIO_Port, &GPIO_InitStruct);
+  GPIO_InitStruct.Pin = Y_ENABLE_Pin | X_DIR_Pin | Y_DIR_Pin | Y_STEP_Pin;
+  HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
+  GPIO_InitStruct.Pin = X_STEP_Pin;
+  HAL_GPIO_Init(X_STEP_GPIO_Port, &GPIO_InitStruct);
+
   /* End switches are wired to ground and use the internal pull-ups. */
-  GPIO_InitStruct.Pin = LIMIT_TOP_Pin | LIMIT_BOTTOM_Pin;
+  GPIO_InitStruct.Pin = LIMIT_TOP_Pin | LIMIT_BOTTOM_Pin | X_LIMIT_LEFT_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
   GPIO_InitStruct.Pull = GPIO_PULLUP;
   HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+  GPIO_InitStruct.Pin = X_LIMIT_RIGHT_Pin;
+  HAL_GPIO_Init(X_LIMIT_RIGHT_GPIO_Port, &GPIO_InitStruct);
+  GPIO_InitStruct.Pin = Y_LIMIT_FRONT_Pin | Y_LIMIT_BACK_Pin;
+  HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
 
   /* USER CODE BEGIN MX_GPIO_Init_2 */
 

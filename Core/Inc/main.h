@@ -75,13 +75,49 @@ void Error_Handler(void);
 #define LIMIT_TOP_GPIO_Port GPIOA
 #define LIMIT_BOTTOM_Pin GPIO_PIN_1
 #define LIMIT_BOTTOM_GPIO_Port GPIOA
+#define X_LIMIT_LEFT_Pin GPIO_PIN_4
+#define X_LIMIT_LEFT_GPIO_Port GPIOA
+#define X_LIMIT_RIGHT_Pin GPIO_PIN_0
+#define X_LIMIT_RIGHT_GPIO_Port GPIOB
+#define X_STEP_Pin GPIO_PIN_6
+#define X_STEP_GPIO_Port GPIOB
+#define X_DIR_Pin GPIO_PIN_7
+#define X_DIR_GPIO_Port GPIOC
+#define X_ENABLE_Pin GPIO_PIN_10
+#define X_ENABLE_GPIO_Port GPIOA
+#define Y_ENABLE_Pin GPIO_PIN_5
+#define Y_ENABLE_GPIO_Port GPIOC
+#define Y_STEP_Pin GPIO_PIN_6
+#define Y_STEP_GPIO_Port GPIOC
+#define Y_DIR_Pin GPIO_PIN_8
+#define Y_DIR_GPIO_Port GPIOC
+#define Y_LIMIT_FRONT_Pin GPIO_PIN_10
+#define Y_LIMIT_FRONT_GPIO_Port GPIOC
+#define Y_LIMIT_BACK_Pin GPIO_PIN_11
+#define Y_LIMIT_BACK_GPIO_Port GPIOC
 
 /* USER CODE BEGIN Private defines */
+/* Continuous motion starts at these RPMs. X and Y hold their start speed. */
+#define X_START_RPM 100U
+#define Y_START_RPM 100U
+#define Z_START_RPM 2U
+#define Z_TARGET_RPM 150U
+
 /* Internal pull-ups, switch common to GND. NO presses low, NC presses high. */
 #define LIMIT_TOP_PRESSED_STATE GPIO_PIN_RESET
 #define LIMIT_BOTTOM_PRESSED_STATE GPIO_PIN_RESET
 /* DIR high is assumed to move the gantry up; change to 0U if wiring is reversed. */
 #define GANTRY_UP_DIR_HIGH 1U
+/* X switches use COM to GND and NO to A2/A3. Set to SET for NC wiring. */
+#define X_LIMIT_LEFT_PRESSED_STATE GPIO_PIN_RESET
+#define X_LIMIT_RIGHT_PRESSED_STATE GPIO_PIN_RESET
+/* Change to 0U if a positive X move goes left. */
+#define X_RIGHT_DIR_HIGH 1U
+/* Y limit switches: COM to GND, NO to CN7-1 (front) or CN7-2 (back). */
+#define Y_LIMIT_FRONT_PRESSED_STATE GPIO_PIN_RESET
+#define Y_LIMIT_BACK_PRESSED_STATE GPIO_PIN_RESET
+/* Change to 0U if a positive Y move goes towards the back. */
+#define Y_FRONT_DIR_HIGH 1U
 
 /* USER CODE END Private defines */
 

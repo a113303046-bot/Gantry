@@ -23,6 +23,8 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "stepper_a4988.h"
+#include "x_motor.h"
+#include "y_motor.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -216,19 +218,38 @@ void USART2_IRQHandler(void)
 
 /* USER CODE BEGIN 1 */
 
-/**
-  * @brief TIM1 capture/compare interrupt counts each completed STEP pulse.
-  */
+/* Channel 1 compare marks the falling edge of a completed STEP pulse. */
+static uint8_t StepPulsePending(TIM_TypeDef *timer)
+{
+  if ((timer->SR & TIM_SR_CC1IF) == 0U)
+  {
+    return 0U;
+  }
+  timer->SR = ~TIM_SR_CC1IF; /* Clear only CC1IF. */
+  return (timer->DIER & TIM_DIER_CC1IE) != 0U;
+}
+
 void TIM1_CC_IRQHandler(void)
 {
-  if ((TIM1->SR & TIM_SR_CC1IF) != 0U)
+  if (StepPulsePending(TIM1))
   {
-    /* TIM status flags clear by writing zero to the relevant bit. */
-    TIM1->SR = ~TIM_SR_CC1IF;
-    if ((TIM1->DIER & TIM_DIER_CC1IE) != 0U)
-    {
-      Stepper_TIM1_CC_IRQHandler();
-    }
+    Stepper_TIM1_CC_IRQHandler();
+  }
+}
+
+void TIM3_IRQHandler(void)
+{
+  if (StepPulsePending(TIM3))
+  {
+    YMotor_TIM3_IRQHandler();
+  }
+}
+
+void TIM4_IRQHandler(void)
+{
+  if (StepPulsePending(TIM4))
+  {
+    XMotor_TIM4_IRQHandler();
   }
 }
 

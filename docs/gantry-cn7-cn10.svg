@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1060" viewBox="0 0 1400 1060" role="img" aria-labelledby="title desc">
+  <title id="title">NUCLEO-F446RE 三軸排針對照</title>
+  <desc id="desc">左為 CN7，右為 CN10。Y 軸使用 CN10 第 2、4、6 腳和 CN7 第 1、2 腳。各色標籤表示三軸驅動器和限位開關使用的腳位。</desc>
+  <rect width="1400" height="1060" fill="#f7fafc"/>
+  <g font-family="Segoe UI, Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+    <text x="44" y="63" font-size="36" fill="#142e47" font-weight="700" text-anchor="start">NUCLEO-F446RE 三軸接線位置</text>
+    <text x="44" y="108" font-size="21" fill="#475d70" font-weight="500" text-anchor="start">從排針上的第 1 腳開始對照。同一個 GPIO 在 Arduino 和 Morpho 排針相通，任選一處接線。</text>
+    <rect x="842" y="28" width="108" height="49" rx="10" fill="#eaf3ff" stroke="#eaf3ff" stroke-width="2"/>
+    <text x="896" y="61" font-size="23" fill="#185db6" font-weight="700" text-anchor="middle">X 軸</text>
+    <rect x="964" y="28" width="108" height="49" rx="10" fill="#e3f7f0" stroke="#e3f7f0" stroke-width="2"/>
+    <text x="1018" y="61" font-size="23" fill="#007666" font-weight="700" text-anchor="middle">Y 軸</text>
+    <rect x="1086" y="28" width="108" height="49" rx="10" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="1140" y="61" font-size="23" fill="#7647a6" font-weight="700" text-anchor="middle">Z 軸</text>
+    <rect x="1208" y="28" width="108" height="49" rx="10" fill="#fff3db" stroke="#fff3db" stroke-width="2"/>
+    <text x="1262" y="61" font-size="23" fill="#b55c00" font-weight="700" text-anchor="middle">3.3 V</text>
+    <rect x="42" y="143" width="642" height="804" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <text x="363" y="187" font-size="29" fill="#142e47" font-weight="700" text-anchor="middle">CN7</text>
+    <text x="77" y="185" font-size="19" fill="#475d70" font-weight="500" text-anchor="start">奇數腳</text>
+    <text x="649" y="185" font-size="19" fill="#475d70" font-weight="500" text-anchor="end">偶數腳</text>
+    <path d="M62 205H664" fill="none" stroke="#d8e1e8" stroke-width="2"/>
+    <rect x="57" y="215" width="246" height="32" rx="6" fill="#e3f7f0" stroke="#e3f7f0" stroke-width="2"/>
+    <text x="290" y="238" font-size="19" fill="#007666" font-weight="700" text-anchor="end">PC10</text>
+    <text x="70" y="238" font-size="19" fill="#007666" font-weight="700" text-anchor="start">Y  前限位</text>
+    <rect x="311" y="215" width="46" height="32" rx="6" fill="#007666" stroke="#007666" stroke-width="2"/>
+    <text x="334" y="238" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+    <rect x="423" y="215" width="246" height="32" rx="6" fill="#e3f7f0" stroke="#e3f7f0" stroke-width="2"/>
+    <text x="436" y="238" font-size="19" fill="#007666" font-weight="700" text-anchor="start">PC11</text>
+    <text x="656" y="238" font-size="19" fill="#007666" font-weight="700" text-anchor="end">Y  後限位</text>
+    <rect x="369" y="215" width="46" height="32" rx="6" fill="#007666" stroke="#007666" stroke-width="2"/>
+    <text x="392" y="238" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+    <rect x="311" y="253" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="276" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">3</text>
+    <rect x="369" y="253" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="276" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">4</text>
+    <rect x="311" y="291" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="314" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">5</text>
+    <rect x="369" y="291" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="314" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">6</text>
+    <rect x="311" y="329" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="352" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">7</text>
+    <rect x="423" y="329" width="246" height="32" rx="6" fill="#edf2f5" stroke="#edf2f5" stroke-width="2"/>
+    <text x="436" y="352" font-size="19" fill="#384959" font-weight="700" text-anchor="start">GND</text>
+    <rect x="369" y="329" width="46" height="32" rx="6" fill="#384959" stroke="#384959" stroke-width="2"/>
+    <text x="392" y="352" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+    <rect x="311" y="367" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="390" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">9</text>
+    <rect x="369" y="367" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="390" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">10</text>
+    <rect x="311" y="405" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="428" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">11</text>
+    <rect x="369" y="405" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="428" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">12</text>
+    <rect x="311" y="443" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="466" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">13</text>
+    <rect x="369" y="443" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="466" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">14</text>
+    <rect x="311" y="481" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="504" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">15</text>
+    <rect x="423" y="481" width="246" height="32" rx="6" fill="#fff3db" stroke="#fff3db" stroke-width="2"/>
+    <text x="436" y="504" font-size="19" fill="#b55c00" font-weight="700" text-anchor="start">3V3</text>
+    <rect x="369" y="481" width="46" height="32" rx="6" fill="#b55c00" stroke="#b55c00" stroke-width="2"/>
+    <text x="392" y="504" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">16</text>
+    <rect x="311" y="519" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="542" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">17</text>
+    <rect x="369" y="519" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="542" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">18</text>
+    <rect x="57" y="557" width="246" height="32" rx="6" fill="#edf2f5" stroke="#edf2f5" stroke-width="2"/>
+    <text x="290" y="580" font-size="19" fill="#384959" font-weight="700" text-anchor="end">GND</text>
+    <rect x="311" y="557" width="46" height="32" rx="6" fill="#384959" stroke="#384959" stroke-width="2"/>
+    <text x="334" y="580" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">19</text>
+    <rect x="423" y="557" width="246" height="32" rx="6" fill="#edf2f5" stroke="#edf2f5" stroke-width="2"/>
+    <text x="436" y="580" font-size="19" fill="#384959" font-weight="700" text-anchor="start">GND</text>
+    <rect x="369" y="557" width="46" height="32" rx="6" fill="#384959" stroke="#384959" stroke-width="2"/>
+    <text x="392" y="580" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">20</text>
+    <rect x="311" y="595" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="618" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">21</text>
+    <rect x="423" y="595" width="246" height="32" rx="6" fill="#edf2f5" stroke="#edf2f5" stroke-width="2"/>
+    <text x="436" y="618" font-size="19" fill="#384959" font-weight="700" text-anchor="start">GND</text>
+    <rect x="369" y="595" width="46" height="32" rx="6" fill="#384959" stroke="#384959" stroke-width="2"/>
+    <text x="392" y="618" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">22</text>
+    <rect x="311" y="633" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="656" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">23</text>
+    <rect x="369" y="633" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="656" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">24</text>
+    <rect x="311" y="671" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="694" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">25</text>
+    <rect x="369" y="671" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="694" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">26</text>
+    <rect x="311" y="709" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="732" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">27</text>
+    <rect x="423" y="709" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="436" y="732" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">PA0</text>
+    <text x="656" y="732" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">Z  上限位</text>
+    <rect x="369" y="709" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="392" y="732" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">28</text>
+    <rect x="311" y="747" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="770" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">29</text>
+    <rect x="423" y="747" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="436" y="770" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">PA1</text>
+    <text x="656" y="770" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">Z  下限位</text>
+    <rect x="369" y="747" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="392" y="770" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">30</text>
+    <rect x="311" y="785" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="808" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">31</text>
+    <rect x="423" y="785" width="246" height="32" rx="6" fill="#eaf3ff" stroke="#eaf3ff" stroke-width="2"/>
+    <text x="436" y="808" font-size="19" fill="#185db6" font-weight="700" text-anchor="start">PA4</text>
+    <text x="656" y="808" font-size="19" fill="#185db6" font-weight="700" text-anchor="end">X  左限位</text>
+    <rect x="369" y="785" width="46" height="32" rx="6" fill="#185db6" stroke="#185db6" stroke-width="2"/>
+    <text x="392" y="808" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">32</text>
+    <rect x="311" y="823" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="846" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">33</text>
+    <rect x="423" y="823" width="246" height="32" rx="6" fill="#eaf3ff" stroke="#eaf3ff" stroke-width="2"/>
+    <text x="436" y="846" font-size="19" fill="#185db6" font-weight="700" text-anchor="start">PB0</text>
+    <text x="656" y="846" font-size="19" fill="#185db6" font-weight="700" text-anchor="end">X  右限位</text>
+    <rect x="369" y="823" width="46" height="32" rx="6" fill="#185db6" stroke="#185db6" stroke-width="2"/>
+    <text x="392" y="846" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">34</text>
+    <rect x="311" y="861" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="884" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">35</text>
+    <rect x="369" y="861" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="884" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">36</text>
+    <rect x="311" y="899" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="334" y="922" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">37</text>
+    <rect x="369" y="899" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="392" y="922" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">38</text>
+    <rect x="716" y="143" width="642" height="804" rx="14" fill="#fff" stroke="#c4d1da" stroke-width="2"/>
+    <text x="1037" y="187" font-size="29" fill="#142e47" font-weight="700" text-anchor="middle">CN10</text>
+    <text x="751" y="185" font-size="19" fill="#475d70" font-weight="500" text-anchor="start">奇數腳</text>
+    <text x="1323" y="185" font-size="19" fill="#475d70" font-weight="500" text-anchor="end">偶數腳</text>
+    <path d="M736 205H1338" fill="none" stroke="#d8e1e8" stroke-width="2"/>
+    <rect x="985" y="215" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="238" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">1</text>
+    <rect x="1097" y="215" width="246" height="32" rx="6" fill="#e3f7f0" stroke="#e3f7f0" stroke-width="2"/>
+    <text x="1110" y="238" font-size="19" fill="#007666" font-weight="700" text-anchor="start">PC8</text>
+    <text x="1330" y="238" font-size="19" fill="#007666" font-weight="700" text-anchor="end">Y  DIR</text>
+    <rect x="1043" y="215" width="46" height="32" rx="6" fill="#007666" stroke="#007666" stroke-width="2"/>
+    <text x="1066" y="238" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+    <rect x="985" y="253" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="276" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">3</text>
+    <rect x="1097" y="253" width="246" height="32" rx="6" fill="#e3f7f0" stroke="#e3f7f0" stroke-width="2"/>
+    <text x="1110" y="276" font-size="19" fill="#007666" font-weight="700" text-anchor="start">PC6</text>
+    <text x="1330" y="276" font-size="19" fill="#007666" font-weight="700" text-anchor="end">Y  STEP</text>
+    <rect x="1043" y="253" width="46" height="32" rx="6" fill="#007666" stroke="#007666" stroke-width="2"/>
+    <text x="1066" y="276" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+    <rect x="985" y="291" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="314" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">5</text>
+    <rect x="1097" y="291" width="246" height="32" rx="6" fill="#e3f7f0" stroke="#e3f7f0" stroke-width="2"/>
+    <text x="1110" y="314" font-size="19" fill="#007666" font-weight="700" text-anchor="start">PC5</text>
+    <text x="1330" y="314" font-size="19" fill="#007666" font-weight="700" text-anchor="end">Y  ENABLE</text>
+    <rect x="1043" y="291" width="46" height="32" rx="6" fill="#007666" stroke="#007666" stroke-width="2"/>
+    <text x="1066" y="314" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+    <rect x="985" y="329" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="352" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">7</text>
+    <rect x="1043" y="329" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="352" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">8</text>
+    <rect x="731" y="367" width="246" height="32" rx="6" fill="#edf2f5" stroke="#edf2f5" stroke-width="2"/>
+    <text x="964" y="390" font-size="19" fill="#384959" font-weight="700" text-anchor="end">GND</text>
+    <rect x="985" y="367" width="46" height="32" rx="6" fill="#384959" stroke="#384959" stroke-width="2"/>
+    <text x="1008" y="390" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">9</text>
+    <rect x="1043" y="367" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="390" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">10</text>
+    <rect x="985" y="405" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="428" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">11</text>
+    <rect x="1043" y="405" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="428" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">12</text>
+    <rect x="985" y="443" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="466" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">13</text>
+    <rect x="1043" y="443" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="466" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">14</text>
+    <rect x="985" y="481" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="504" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">15</text>
+    <rect x="1043" y="481" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="504" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">16</text>
+    <rect x="731" y="519" width="246" height="32" rx="6" fill="#eaf3ff" stroke="#eaf3ff" stroke-width="2"/>
+    <text x="964" y="542" font-size="19" fill="#185db6" font-weight="700" text-anchor="end">PB6</text>
+    <text x="744" y="542" font-size="19" fill="#185db6" font-weight="700" text-anchor="start">X  STEP</text>
+    <rect x="985" y="519" width="46" height="32" rx="6" fill="#185db6" stroke="#185db6" stroke-width="2"/>
+    <text x="1008" y="542" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">17</text>
+    <rect x="1043" y="519" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="542" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">18</text>
+    <rect x="731" y="557" width="246" height="32" rx="6" fill="#eaf3ff" stroke="#eaf3ff" stroke-width="2"/>
+    <text x="964" y="580" font-size="19" fill="#185db6" font-weight="700" text-anchor="end">PC7</text>
+    <text x="744" y="580" font-size="19" fill="#185db6" font-weight="700" text-anchor="start">X  DIR</text>
+    <rect x="985" y="557" width="46" height="32" rx="6" fill="#185db6" stroke="#185db6" stroke-width="2"/>
+    <text x="1008" y="580" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">19</text>
+    <rect x="1097" y="557" width="246" height="32" rx="6" fill="#edf2f5" stroke="#edf2f5" stroke-width="2"/>
+    <text x="1110" y="580" font-size="19" fill="#384959" font-weight="700" text-anchor="start">GND</text>
+    <rect x="1043" y="557" width="46" height="32" rx="6" fill="#384959" stroke="#384959" stroke-width="2"/>
+    <text x="1066" y="580" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">20</text>
+    <rect x="731" y="595" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="964" y="618" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">PA9</text>
+    <text x="744" y="618" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">Z  DIR</text>
+    <rect x="985" y="595" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="1008" y="618" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">21</text>
+    <rect x="1043" y="595" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="618" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">22</text>
+    <rect x="731" y="633" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="964" y="656" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">PA8</text>
+    <text x="744" y="656" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">Z  STEP</text>
+    <rect x="985" y="633" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="1008" y="656" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">23</text>
+    <rect x="1043" y="633" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="656" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">24</text>
+    <rect x="731" y="671" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="964" y="694" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">PB10</text>
+    <text x="744" y="694" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">Z  ENABLE</text>
+    <rect x="985" y="671" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="1008" y="694" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">25</text>
+    <rect x="1043" y="671" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="694" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">26</text>
+    <rect x="731" y="709" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="964" y="732" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">PB4</text>
+    <text x="744" y="732" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">Z  MS1</text>
+    <rect x="985" y="709" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="1008" y="732" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">27</text>
+    <rect x="1043" y="709" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="732" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">28</text>
+    <rect x="731" y="747" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="964" y="770" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">PB5</text>
+    <text x="744" y="770" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">Z  MS2</text>
+    <rect x="985" y="747" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="1008" y="770" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">29</text>
+    <rect x="1043" y="747" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="770" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">30</text>
+    <rect x="731" y="785" width="246" height="32" rx="6" fill="#f4edff" stroke="#f4edff" stroke-width="2"/>
+    <text x="964" y="808" font-size="19" fill="#7647a6" font-weight="700" text-anchor="end">PB3</text>
+    <text x="744" y="808" font-size="19" fill="#7647a6" font-weight="700" text-anchor="start">Z  MS3</text>
+    <rect x="985" y="785" width="46" height="32" rx="6" fill="#7647a6" stroke="#7647a6" stroke-width="2"/>
+    <text x="1008" y="808" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">31</text>
+    <rect x="1043" y="785" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="808" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">32</text>
+    <rect x="731" y="823" width="246" height="32" rx="6" fill="#eaf3ff" stroke="#eaf3ff" stroke-width="2"/>
+    <text x="964" y="846" font-size="19" fill="#185db6" font-weight="700" text-anchor="end">PA10</text>
+    <text x="744" y="846" font-size="19" fill="#185db6" font-weight="700" text-anchor="start">X  ENABLE</text>
+    <rect x="985" y="823" width="46" height="32" rx="6" fill="#185db6" stroke="#185db6" stroke-width="2"/>
+    <text x="1008" y="846" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">33</text>
+    <rect x="1043" y="823" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="846" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">34</text>
+    <rect x="985" y="861" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="884" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">35</text>
+    <rect x="1043" y="861" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="884" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">36</text>
+    <rect x="985" y="899" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1008" y="922" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">37</text>
+    <rect x="1043" y="899" width="46" height="32" rx="6" fill="#f2f5f7" stroke="#f2f5f7" stroke-width="2"/>
+    <text x="1066" y="922" font-size="18" fill="#708296" font-weight="700" text-anchor="middle">38</text>
+    <text x="44" y="992" font-size="21" fill="#142e47" font-weight="600" text-anchor="start">Y 軸控制線接 CN10 同一欄的 2、4、6 腳，分別為 DIR、STEP、ENABLE。前、後限位開關的 COM 接 GND。</text>
+    <text x="44" y="1032" font-size="20" fill="#475d70" font-weight="500" text-anchor="start">灰色數字僅表示未列入此圖。接線前請斷電，請勿把 ENABLE 同時接 GPIO 和 GND。</text>
+  </g>
+</svg>
