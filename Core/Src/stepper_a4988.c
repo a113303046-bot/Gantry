@@ -1,4 +1,5 @@
 #include "stepper_a4988.h"
+#include "main.h"
 
 #if STEPPER_DEBUG_UART_ENABLE
 #include <stdio.h>
@@ -42,6 +43,7 @@ static volatile uint32_t completed_pulses;
 static volatile uint32_t stop_pulses_remaining;
 static volatile uint32_t pending_period_ticks;
 static volatile uint8_t pending_period_valid;
+static volatile uint8_t current_dir_high;
 
 /* Motion quantities use full-step equivalents, independent of microstep mode. */
 static float current_rate_steps_s;
@@ -198,6 +200,27 @@ static void Stepper_StopTimerFromIsr(void)
   motion_active = 0U;
 }
 
+Stepper_LimitStatus_t Stepper_GetLimitStatus(uint8_t dir_high)
+{
+  Stepper_LimitStatus_t status;
+  if ((dir_high != 0U) == (GANTRY_UP_DIR_HIGH != 0U))
+  {
+    status.level = HAL_GPIO_ReadPin(LIMIT_TOP_GPIO_Port, LIMIT_TOP_Pin);
+    status.pressed = (status.level == LIMIT_TOP_PRESSED_STATE);
+  }
+  else
+  {
+    status.level = HAL_GPIO_ReadPin(LIMIT_BOTTOM_GPIO_Port, LIMIT_BOTTOM_Pin);
+    status.pressed = (status.level == LIMIT_BOTTOM_PRESSED_STATE);
+  }
+  return status;
+}
+
+uint8_t Stepper_IsLimitActiveForDirection(uint8_t dir_high)
+{
+  return Stepper_GetLimitStatus(dir_high).pressed;
+}
+
 void Stepper_Init(void)
 {
   GPIO_InitTypeDef gpio = {0};
@@ -247,9 +270,6 @@ void Stepper_Init(void)
   HAL_NVIC_EnableIRQ(TIM1_CC_IRQn);
 
 #if STEPPER_DEBUG_UART_ENABLE
-  HAL_NVIC_SetPriority(USART2_IRQn, 1U, 0U);
-  HAL_NVIC_ClearPendingIRQ(USART2_IRQn);
-  HAL_NVIC_EnableIRQ(USART2_IRQn);
   debug_tx_busy = 0U;
   debug_last_ms = HAL_GetTick();
 #endif
@@ -263,6 +283,7 @@ void Stepper_Init(void)
   stop_requested = 0U;
   continuous_mode = 0U;
   stop_mode = 0U;
+  current_dir_high = 0U;
   motion_state = STEPPER_STATE_IDLE;
   current_rate_steps_s = 0.0f;
   current_accel_steps_s2 = 0.0f;
@@ -451,6 +472,10 @@ static HAL_StatusTypeDef Stepper_StartPulseMove(uint8_t dir_high,
   {
     return HAL_ERROR;
   }
+  if (Stepper_IsLimitActiveForDirection(dir_high) != 0U)
+  {
+    return HAL_ERROR;
+  }
 
   if (start_rate < min_rate)
   {
@@ -477,6 +502,11 @@ static HAL_StatusTypeDef Stepper_StartPulseMove(uint8_t dir_high,
 
   primask = __get_PRIMASK();
   __disable_irq();
+  if (Stepper_IsLimitActiveForDirection(dir_high) != 0U)
+  {
+    __set_PRIMASK(primask);
+    return HAL_ERROR;
+  }
   target_pulses = pulses;
   completed_pulses = 0U;
   stop_pulses_remaining = 0U;
@@ -485,6 +515,7 @@ static HAL_StatusTypeDef Stepper_StartPulseMove(uint8_t dir_high,
   continuous_mode = 0U;
   stop_mode = 0U;
   motion_state = STEPPER_STATE_ACCEL;
+  current_dir_high = (dir_high != 0U) ? 1U : 0U;
 
   HAL_GPIO_WritePin(A4988_DIR_PORT, A4988_DIR_PIN,
                     dir_high ? GPIO_PIN_SET : GPIO_PIN_RESET);
@@ -569,6 +600,10 @@ HAL_StatusTypeDef Stepper_RunContinuous(uint8_t dir_high)
   {
     return HAL_BUSY;
   }
+  if (Stepper_IsLimitActiveForDirection(dir_high) != 0U)
+  {
+    return HAL_ERROR;
+  }
 
   if (start_rate < min_rate)
   {
@@ -584,6 +619,11 @@ HAL_StatusTypeDef Stepper_RunContinuous(uint8_t dir_high)
 
   primask = __get_PRIMASK();
   __disable_irq();
+  if (Stepper_IsLimitActiveForDirection(dir_high) != 0U)
+  {
+    __set_PRIMASK(primask);
+    return HAL_ERROR;
+  }
   target_pulses = 0U;
   completed_pulses = 0U;
   stop_pulses_remaining = 0U;
@@ -592,6 +632,7 @@ HAL_StatusTypeDef Stepper_RunContinuous(uint8_t dir_high)
   continuous_mode = 1U;
   stop_mode = 0U;
   motion_state = STEPPER_STATE_ACCEL;
+  current_dir_high = (dir_high != 0U) ? 1U : 0U;
 
   HAL_GPIO_WritePin(A4988_DIR_PORT, A4988_DIR_PIN,
                     dir_high ? GPIO_PIN_SET : GPIO_PIN_RESET);
@@ -891,7 +932,14 @@ void Stepper_TIM1_CC_IRQHandler(void)
     return;
   }
 
+  /* CC1 is the falling edge, so count this pulse even if it hit a limit. */
   completed_pulses++;
+  if (Stepper_IsLimitActiveForDirection(current_dir_high) != 0U)
+  {
+    Stepper_EmergencyStop();
+    return;
+  }
+
   if (stop_mode != 0U)
   {
     if (stop_pulses_remaining > 0U)

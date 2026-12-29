@@ -71,8 +71,17 @@ void Error_Handler(void);
 #define TCK_GPIO_Port GPIOA
 #define SWO_Pin GPIO_PIN_3
 #define SWO_GPIO_Port GPIOB
+#define LIMIT_TOP_Pin GPIO_PIN_0
+#define LIMIT_TOP_GPIO_Port GPIOA
+#define LIMIT_BOTTOM_Pin GPIO_PIN_1
+#define LIMIT_BOTTOM_GPIO_Port GPIOA
 
 /* USER CODE BEGIN Private defines */
+/* Internal pull-ups, switch common to GND. NO presses low, NC presses high. */
+#define LIMIT_TOP_PRESSED_STATE GPIO_PIN_RESET
+#define LIMIT_BOTTOM_PRESSED_STATE GPIO_PIN_RESET
+/* DIR high is assumed to move the gantry up; change to 0U if wiring is reversed. */
+#define GANTRY_UP_DIR_HIGH 1U
 
 /* USER CODE END Private defines */
 

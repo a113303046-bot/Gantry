@@ -36,6 +36,12 @@ typedef struct
   Stepper_State_t state;
 } Stepper_Telemetry_t;
 
+typedef struct
+{
+  GPIO_PinState level;
+  uint8_t pressed;
+} Stepper_LimitStatus_t;
+
 void Stepper_Init(void);
 HAL_StatusTypeDef Stepper_SetStepAngleDeg(float angle_deg);
 HAL_StatusTypeDef Stepper_SetMicrostep(Stepper_Microstep_t microstep);
@@ -49,6 +55,10 @@ HAL_StatusTypeDef Stepper_MoveSteps(int32_t full_steps);
 HAL_StatusTypeDef Stepper_RunContinuous(uint8_t dir_high);
 void Stepper_Stop(void);
 void Stepper_EmergencyStop(void);
+/* Raw level and decoded state from the same GPIO sample. */
+Stepper_LimitStatus_t Stepper_GetLimitStatus(uint8_t dir_high);
+/* Returns 1 when the active end switch blocks this DIR level. */
+uint8_t Stepper_IsLimitActiveForDirection(uint8_t dir_high);
 uint8_t Stepper_IsBusy(void);
 Stepper_State_t Stepper_GetState(void);
 void Stepper_GetTelemetry(Stepper_Telemetry_t *telemetry);

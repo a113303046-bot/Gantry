@@ -21,6 +21,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "gantry_console.h"
 #include "stepper_a4988.h"
 
 /* USER CODE END Includes */
@@ -101,7 +102,8 @@ int main(void)
   {
     Error_Handler();
   }
-  if (Stepper_RunContinuous(1U) != HAL_OK)
+  /* Keep STEP idle until a complete command arrives on USART2. */
+  if (GantryConsole_Init() != HAL_OK)
   {
     Error_Handler();
   }
@@ -115,6 +117,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    GantryConsole_Update();
     Stepper_Update();
     __WFI();
   }
@@ -234,6 +237,12 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(LD2_GPIO_Port, &GPIO_InitStruct);
+
+  /* End switches are wired to ground and use the internal pull-ups. */
+  GPIO_InitStruct.Pin = LIMIT_TOP_Pin | LIMIT_BOTTOM_Pin;
+  GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+  GPIO_InitStruct.Pull = GPIO_PULLUP;
+  HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
 
   /* USER CODE BEGIN MX_GPIO_Init_2 */
 
